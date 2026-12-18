@@ -1,5 +1,10 @@
 # Fernwick & Co. — E-Commerce Product Catalog & Interactive Shopping Cart
 
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![E-Commerce](https://img.shields.io/badge/E--Commerce-Storefront-blue?style=flat-square)
+
+
 A small, print-catalogue-feeling storefront built with **React 18 + Vite**,
 **React Router v6**, **Context + useReducer**, and **plain CSS** with custom
 properties. Product data comes from the public
